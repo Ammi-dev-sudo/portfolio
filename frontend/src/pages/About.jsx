@@ -144,9 +144,11 @@ export default function About() {
           </div>
 
           <Reveal delay={300} y={60} className="relative">
-            <div className="relative mx-auto w-full max-w-sm">
+            <TiltCard max={7} className="portrait-scene relative mx-auto w-full max-w-sm">
               <div className="absolute inset-6 animate-pulse rounded-full bg-gradient-to-tr from-iris/25 via-acid/15 to-ember/20 blur-3xl" />
-              <div className="portrait-frame relative aspect-[4/5] w-full border border-ink/10 bg-panel">
+              <div className="portrait-orbit portrait-orbit-one" aria-hidden="true" />
+              <div className="portrait-orbit portrait-orbit-two" aria-hidden="true" />
+              <div className="portrait-frame portrait-depth relative aspect-[4/5] w-full border border-ink/10 bg-panel">
                 <img
                   src="/images/photo-apropos.jpg"
                   alt="ANDRIAMANANA Ammi Joda"
@@ -163,7 +165,7 @@ export default function About() {
                   <Coffee size={18} className="text-acid" />
                 </div>
               </div>
-            </div>
+            </TiltCard>
           </Reveal>
         </div>
 
@@ -265,7 +267,8 @@ export default function About() {
             <div className="absolute left-[1.35rem] top-4 bottom-4 w-px bg-gradient-to-b from-acid/50 via-ink/10 to-transparent" />
             {timeline.map((item, index) => (
               <Reveal key={item.year} delay={index * 120} y={40}>
-                <div className="group relative flex gap-5 rounded-3xl border border-ink/10 bg-panel/50 p-6 transition-colors hover:border-acid/30 sm:p-7">
+                <TiltCard max={3}>
+                <div className="depth-card group relative flex gap-5 rounded-3xl border border-ink/10 bg-panel/50 p-6 transition-colors hover:border-acid/30 sm:p-7">
                   <span className="relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-ink/15 bg-void font-mono text-[10px] text-acid transition-colors group-hover:border-acid">
                     {item.year}
                   </span>
@@ -276,6 +279,7 @@ export default function About() {
                     <p className="mt-2 text-sm leading-relaxed text-mist">{item.description}</p>
                   </div>
                 </div>
+                </TiltCard>
               </Reveal>
             ))}
           </div>
@@ -293,13 +297,15 @@ export default function About() {
             const Icon = value.icon
             return (
               <Reveal key={value.title} delay={index * 110} y={40}>
-                <div className="h-full rounded-3xl border border-ink/10 bg-panel/50 p-7 text-center transition-colors hover:border-acid/30">
+                <TiltCard max={5}>
+                <div className="depth-card h-full rounded-3xl border border-ink/10 bg-panel/50 p-7 text-center transition-colors hover:border-acid/30">
                   <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl border border-acid/20 bg-acid/10 text-acid">
                     <Icon size={22} />
                   </span>
                   <h3 className="mt-5 font-display text-xl font-bold text-ink">{value.title}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-mist">{value.description}</p>
                 </div>
+                </TiltCard>
               </Reveal>
             )
           })}

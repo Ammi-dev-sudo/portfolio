@@ -216,10 +216,13 @@ export default function Home() {
             </div>
 
             <Reveal delay={380} y={70} className="relative">
-              <div className="relative mx-auto w-full max-w-md">
+              <TiltCard max={7} className="portrait-scene relative mx-auto w-full max-w-md">
                 <div className="absolute inset-8 animate-pulse rounded-full bg-gradient-to-tr from-acid/25 via-iris/20 to-ember/20 blur-3xl" />
 
-                <div className="portrait-frame relative aspect-[4/5] w-full border border-ink/10 bg-panel">
+                <div className="portrait-orbit portrait-orbit-one" aria-hidden="true" />
+                <div className="portrait-orbit portrait-orbit-two" aria-hidden="true" />
+
+                <div className="portrait-frame portrait-depth relative aspect-[4/5] w-full border border-ink/10 bg-panel">
                   <img
                     src="/images/photo-accueil.jpg"
                     alt="ANDRIAMANANA Ammi Joda"
@@ -243,7 +246,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="animate-float absolute left-0 top-12 rounded-2xl border border-ink/10 bg-panel/85 px-3 py-2.5 backdrop-blur-md sm:-left-8 sm:px-4 sm:py-3">
+                <div className="portrait-chip portrait-chip-front animate-float absolute left-0 top-12 rounded-2xl border border-ink/10 bg-panel/85 px-3 py-2.5 backdrop-blur-md sm:-left-8 sm:px-4 sm:py-3">
                   <Code2 size={18} className="text-acid" />
                   <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.16em] text-mist">
                     Frontend
@@ -251,7 +254,7 @@ export default function Home() {
                   <p className="text-sm font-semibold text-ink">React</p>
                 </div>
 
-                <div className="animate-float-slow absolute right-0 top-1/3 rounded-2xl border border-ink/10 bg-panel/85 px-3 py-2.5 backdrop-blur-md sm:-right-7 sm:px-4 sm:py-3">
+                <div className="portrait-chip portrait-chip-back animate-float-slow absolute right-0 top-1/3 rounded-2xl border border-ink/10 bg-panel/85 px-3 py-2.5 backdrop-blur-md sm:-right-7 sm:px-4 sm:py-3">
                   <Database size={18} className="text-iris" />
                   <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.16em] text-mist">
                     Back-end
@@ -259,13 +262,13 @@ export default function Home() {
                   <p className="text-sm font-semibold text-ink">Java · Python · PHP</p>
                 </div>
 
-                <div className="animate-float absolute -bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full border border-acid/30 bg-void/80 px-4 py-2 backdrop-blur-md sm:left-10 sm:translate-x-0">
+                <div className="portrait-chip portrait-chip-low animate-float absolute -bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full border border-acid/30 bg-void/80 px-4 py-2 backdrop-blur-md sm:left-10 sm:translate-x-0">
                   <Sparkles size={14} className="text-acid" />
                   <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink">
                     Full-Stack
                   </span>
                 </div>
-              </div>
+              </TiltCard>
             </Reveal>
           </div>
 

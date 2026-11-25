@@ -14,6 +14,7 @@ import MadagascarFlag from '../components/MadagascarFlag'
 import FacebookIcon from '../components/FacebookIcon'
 import GithubIcon from '../components/GithubIcon'
 import WhatsAppIcon from '../components/WhatsAppIcon'
+import TiltCard from '../components/TiltCard'
 import { CONTACT } from '../data/contact'
 
 export default function Contact() {
@@ -54,6 +55,7 @@ export default function Contact() {
         <div className="mt-14 grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
           <div className="space-y-4">
             <Reveal delay={80}>
+              <TiltCard max={4}>
               <div className="relative overflow-hidden rounded-3xl border border-acid/25 bg-acid/[0.06] p-6">
                 <div className="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-acid/10 blur-2xl" />
                 <div className="relative flex items-center gap-2">
@@ -81,9 +83,11 @@ export default function Contact() {
                   {CONTACT.addressLine1} · {CONTACT.addressLine2}
                 </p>
               </div>
+              </TiltCard>
             </Reveal>
 
             <Reveal delay={140}>
+              <TiltCard max={3}>
               <div className="rounded-3xl border border-ink/10 bg-panel/60 p-6">
                 <h2 className="font-mono text-[10px] uppercase tracking-[0.2em] text-mist/60">
                   Coordonnées
@@ -180,6 +184,7 @@ export default function Contact() {
                   </a>
                 </div>
               </div>
+              </TiltCard>
             </Reveal>
 
             <Reveal delay={200}>
@@ -194,6 +199,7 @@ export default function Contact() {
           </div>
 
           <Reveal delay={120} y={50}>
+            <TiltCard max={3}>
             <div className="relative overflow-hidden rounded-3xl border border-ink/10 bg-panel/60 p-5 sm:p-8">
               <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-acid/50 to-transparent" />
 
@@ -308,6 +314,7 @@ export default function Contact() {
                 </a>
               </div>
             </div>
+            </TiltCard>
           </Reveal>
         </div>
       </div>

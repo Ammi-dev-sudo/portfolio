@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import GithubIcon from '../components/GithubIcon'
 import Reveal from '../components/Reveal'
+import TiltCard from '../components/TiltCard'
 import { getProjectBySlug, getProjects } from '../services/projectService'
 
 const TYPE_LABELS = {
@@ -194,6 +195,7 @@ export default function ProjectDetail() {
         </div>
 
         <Reveal delay={200} y={50} className="mt-10">
+          <TiltCard max={3}>
           <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-panel">
             {project.thumbnail ? (
               <img
@@ -210,6 +212,7 @@ export default function ProjectDetail() {
             )}
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-void/50 via-transparent to-transparent" />
           </div>
+          </TiltCard>
         </Reveal>
 
         <div className="mt-14 grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
