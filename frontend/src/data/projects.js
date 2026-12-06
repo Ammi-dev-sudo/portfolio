@@ -1,5 +1,144 @@
 const projects = [
   {
+    "id": 11,
+    "title": "Parkinina",
+    "project_type": "web",
+    "slug": "parkinina",
+    "short_description": "Poste de contrôle pour la gestion d'un parking : occupation du parc en temps réel, plan des places, réservations, abonnements, entrées/sorties et encaissements.",
+    "description": "Parkinina est un poste de contrôle web pour la gestion complète d'un parking, avec une interface Angular 22 et un backend API REST.\n\nIl réunit l'exploitation du parc dans une seule console :\n\n• POSTE DE CONTRÔLE — taux d'occupation en temps réel, places disponibles/occupées/réservées, sessions ouvertes, réservations actives et recettes du jour.\n• PLAN DES PLACES — vue des travées par zone avec statuts (libre, réservée, occupée, hors service), types (standard, PMR, VIP, abonné) et registre filtrable.\n• RÉSERVATIONS — création, modification et suivi du cycle de vie des créneaux (confirmée, en cours, terminée, annulée, en attente).\n• ABONNEMENTS — formules journalières, hebdomadaires, mensuelles et annuelles, échéances proches et renouvellements.\n• ENTRÉES / SORTIES — enregistrement des passages, calcul du montant dû et encaissement.\n• STATISTIQUES — calendrier d'activité, revenus du mois, entrées et réservations par jour, tendance hebdomadaire.\n• RÉFÉRENTIELS — véhicules, grille tarifaire (prix horaire, minimum, plafond, remises et majorations) et utilisateurs.\n• SÉCURITÉ — authentification HTTP Basic, rôles Administrateur, Manager, Opérateur et Utilisateur, avec accès restreint par page.\n\nL'interface responsive adopte une identité rouge profond, un thème clair et des animations de transition discrètes, avec respect de prefers-reduced-motion.",
+    "thumbnail": "/projects/parkinina/thumbnail.webp",
+    "technologies": [
+      {
+        "id": 1110,
+        "name": "Angular",
+        "order": 0
+      },
+      {
+        "id": 1111,
+        "name": "TypeScript",
+        "order": 1
+      },
+      {
+        "id": 1112,
+        "name": "RxJS",
+        "order": 2
+      },
+      {
+        "id": 1113,
+        "name": "HTML/CSS",
+        "order": 3
+      },
+      {
+        "id": 1114,
+        "name": "API REST",
+        "order": 4
+      },
+      {
+        "id": 1115,
+        "name": "HTTP Basic Auth",
+        "order": 5
+      }
+    ],
+    "role": "Développeur Front-End",
+    "client": "Projet scolaire (TPE)",
+    "demo_url": null,
+    "github_url": null,
+    "project_url": null,
+    "year": 2026,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": true,
+    "tags": "angular, typescript, rxjs, parking, gestion, reservation, abonnement, dashboard, web",
+    "created_at": "2026-12-06 14:56:00",
+    "updated_at": "2026-12-06 14:56:00",
+    "images": [
+      {
+        "id": 1102,
+        "image": "/projects/parkinina/gallery-1.webp",
+        "caption": "Tableau de bord — occupation du parc et indicateurs en temps réel",
+        "order": 0
+      },
+      {
+        "id": 1105,
+        "image": "/projects/parkinina/gallery-2.webp",
+        "caption": "Plan des places — vue des travées par zone",
+        "order": 1
+      },
+      {
+        "id": 1106,
+        "image": "/projects/parkinina/gallery-3.webp",
+        "caption": "Plan des places — inventaire et filtrage des emplacements",
+        "order": 2
+      },
+      {
+        "id": 1107,
+        "image": "/projects/parkinina/gallery-4.webp",
+        "caption": "Réservations — plan opérationnel et disponibilité",
+        "order": 3
+      },
+      {
+        "id": 1108,
+        "image": "/projects/parkinina/gallery-5.webp",
+        "caption": "Réservations — planning des créneaux et statuts",
+        "order": 4
+      },
+      {
+        "id": 1109,
+        "image": "/projects/parkinina/gallery-6.webp",
+        "caption": "Abonnements — formules et échéances proches",
+        "order": 5
+      },
+      {
+        "id": 1110,
+        "image": "/projects/parkinina/gallery-7.webp",
+        "caption": "Abonnements — portefeuille et renouvellements",
+        "order": 6
+      },
+      {
+        "id": 1111,
+        "image": "/projects/parkinina/gallery-8.webp",
+        "caption": "Entrées / sorties — sessions de stationnement et encaissements",
+        "order": 7
+      },
+      {
+        "id": 1103,
+        "image": "/projects/parkinina/gallery-9.webp",
+        "caption": "Statistiques — calendrier d'activité et revenus du mois",
+        "order": 8
+      },
+      {
+        "id": 1104,
+        "image": "/projects/parkinina/gallery-10.webp",
+        "caption": "Statistiques — tendance des revenus par semaine",
+        "order": 9
+      },
+      {
+        "id": 1112,
+        "image": "/projects/parkinina/gallery-11.webp",
+        "caption": "Véhicules — parc et rattachement aux propriétaires",
+        "order": 10
+      },
+      {
+        "id": 1113,
+        "image": "/projects/parkinina/gallery-12.webp",
+        "caption": "Grille tarifaire — prix horaires, plafonds et majorations",
+        "order": 11
+      },
+      {
+        "id": 1114,
+        "image": "/projects/parkinina/gallery-13.webp",
+        "caption": "Utilisateurs — comptes, rôles et types d'abonnés",
+        "order": 12
+      },
+      {
+        "id": 1101,
+        "image": "/projects/parkinina/gallery-14.webp",
+        "caption": "Connexion — poste de contrôle et comptes de démonstration",
+        "order": 13
+      }
+    ]
+  },
+  {
     "id": 9,
     "title": "PharmaGest",
     "project_type": "web",
