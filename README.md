@@ -19,8 +19,8 @@ Portfolio développé avec **React + Vite** (frontend). Les projets sont désorm
 - Facebook : Ammi
 - Langues : français (courant), anglais (intermédiaire), malagasy (natif)
 - Nationalité : Malagasy (drapeau affiché discrètement dans le Hero)
-- Technologies : Java, Java EE, Python, PHP, SQL, React, React Native, Angular, TypeScript, Django, MySQL, SQLite, PostgreSQL, Git/GitHub, Merise/UML, MVC/DAO
-- Projets : Parkinina, PharmaGest, VolyLegume, Tantsaha Connecte, Taxiko, Rencontre des Samy Tia, Énergie de bâtiment, Vente Fictive, Biblio, Portfolio
+- Technologies : Java, Java EE, Spring Boot, Python, PHP, SQL, React, React Native, Angular, TypeScript, Django, MySQL, SQLite, PostgreSQL, Git/GitHub, Merise/UML, MVC/DAO
+- Projets : LivreoAty, Parkinina, PharmaGest, VolyLegume, Tantsaha Connecte, Taxiko, Rencontre des Samy Tia, Énergie de bâtiment, Vente Fictive, Biblio, Portfolio
 
 ## Stack
 - **Frontend** : React 19 + Vite + Tailwind CSS 4 + React Router DOM

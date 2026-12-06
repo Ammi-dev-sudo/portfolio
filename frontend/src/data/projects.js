@@ -1,5 +1,154 @@
 const projects = [
   {
+    "id": 12,
+    "title": "LivreoAty",
+    "project_type": "web",
+    "slug": "livreoaty",
+    "short_description": "Plateforme de gestion et de suivi des livraisons : commandes, affectation des livreurs, suivi GPS, incidents, tarification et analyses.",
+    "description": "LivreoAty est une plateforme complète de gestion et de suivi des livraisons à Antananarivo, avec une interface Angular 22 et une API REST Spring Boot.\n\nElle couvre l'ensemble du cycle de livraison :\n\n• COMMANDE EN LIGNE — catalogue produits, panier, adresses, estimation du tarif et création de la commande.\n• TABLEAU DE BORD — commandes, livraisons réussies, clients, livreurs actifs, évolution des livraisons et carte des missions.\n• COMMANDES — registre filtrable, priorités, statuts, affectation des livreurs et détail avec historique de suivi.\n• FLOTTE — disponibilité des livreurs, zones, véhicules, capacités et charge en cours.\n• SUIVI EN DIRECT — itinéraires et missions sur carte interactive Leaflet/OpenStreetMap, actualisation automatique.\n• INCIDENTS — signalement, priorité, affectation et résolution avec traçabilité.\n• CLIENTS ET ENTREPRISES — synthèse des clients, volumes et dernières commandes.\n• TARIFICATION — forfait de base, prix au kilomètre, au kilogramme et au mètre cube, majorations et règles opérationnelles.\n• ANALYSES — chiffre d'affaires, volumes, taux de réussite, délais, revenus par livreur et indicateurs opérationnels.\n• SÉCURITÉ — authentification HTTP Basic et rôles Administrateur, Manager, Opérateur, Client, Entreprise et Livreur, avec accès restreint par écran.\n\nL'interface responsive propose un thème clair/sombre soigné, des tableaux opérationnels et des cartes interactives pour le pilotage quotidien des livraisons.",
+    "thumbnail": "/projects/livreoaty/thumbnail.webp",
+    "technologies": [
+      {
+        "id": 1210,
+        "name": "Angular",
+        "order": 0
+      },
+      {
+        "id": 1211,
+        "name": "TypeScript",
+        "order": 1
+      },
+      {
+        "id": 1212,
+        "name": "RxJS",
+        "order": 2
+      },
+      {
+        "id": 1213,
+        "name": "Leaflet",
+        "order": 3
+      },
+      {
+        "id": 1214,
+        "name": "HTML/CSS",
+        "order": 4
+      },
+      {
+        "id": 1215,
+        "name": "Spring Boot",
+        "order": 5
+      },
+      {
+        "id": 1216,
+        "name": "Java",
+        "order": 6
+      },
+      {
+        "id": 1217,
+        "name": "API REST",
+        "order": 7
+      }
+    ],
+    "role": "Développeur Full-Stack",
+    "client": "Projet scolaire (TPE)",
+    "demo_url": "https://livreoaty.vercel.app",
+    "github_url": "https://github.com/Ammi-dev-sudo/LivreoAty",
+    "project_url": null,
+    "year": 2026,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": true,
+    "tags": "angular, typescript, spring boot, java, leaflet, livraison, logistique, suivi gps, dashboard, web",
+    "created_at": "2026-12-06 17:18:00",
+    "updated_at": "2026-12-06 17:18:00",
+    "images": [
+      {
+        "id": 1203,
+        "image": "/projects/livreoaty/gallery-1.webp",
+        "caption": "Tableau de bord — indicateurs et évolution des livraisons",
+        "order": 0
+      },
+      {
+        "id": 1201,
+        "image": "/projects/livreoaty/gallery-2.webp",
+        "caption": "Page d'accueil — présentation du service de livraison",
+        "order": 1
+      },
+      {
+        "id": 1202,
+        "image": "/projects/livreoaty/gallery-3.webp",
+        "caption": "Connexion — comptes de démonstration par rôle",
+        "order": 2
+      },
+      {
+        "id": 1204,
+        "image": "/projects/livreoaty/gallery-4.webp",
+        "caption": "Tableau de bord — commandes récentes et missions en direct",
+        "order": 3
+      },
+      {
+        "id": 1207,
+        "image": "/projects/livreoaty/gallery-5.webp",
+        "caption": "Commandes — registre opérationnel et actions",
+        "order": 4
+      },
+      {
+        "id": 1210,
+        "image": "/projects/livreoaty/gallery-6.webp",
+        "caption": "Suivi en direct — itinéraires et missions sur carte",
+        "order": 5
+      },
+      {
+        "id": 1208,
+        "image": "/projects/livreoaty/gallery-7.webp",
+        "caption": "Livreurs — disponibilité, zones et capacités de la flotte",
+        "order": 6
+      },
+      {
+        "id": 1209,
+        "image": "/projects/livreoaty/gallery-8.webp",
+        "caption": "Incidents — signalements, priorités et résolution",
+        "order": 7
+      },
+      {
+        "id": 1205,
+        "image": "/projects/livreoaty/gallery-9.webp",
+        "caption": "Analyses — chiffre d'affaires, volumes et taux de réussite",
+        "order": 8
+      },
+      {
+        "id": 1206,
+        "image": "/projects/livreoaty/gallery-10.webp",
+        "caption": "Analyses — revenus par livreur et derniers incidents",
+        "order": 9
+      },
+      {
+        "id": 1211,
+        "image": "/projects/livreoaty/gallery-11.webp",
+        "caption": "Catalogue — produits et ajout au panier",
+        "order": 10
+      },
+      {
+        "id": 1212,
+        "image": "/projects/livreoaty/gallery-12.webp",
+        "caption": "Panier — préparation de commande et estimation",
+        "order": 11
+      },
+      {
+        "id": 1213,
+        "image": "/projects/livreoaty/gallery-13.webp",
+        "caption": "Clients — synthèse des clients et commerces",
+        "order": 12
+      },
+      {
+        "id": 1214,
+        "image": "/projects/livreoaty/gallery-14.webp",
+        "caption": "Tarification — socle de calcul et règles opérationnelles",
+        "order": 13
+      }
+    ]
+  },
+  {
     "id": 11,
     "title": "Parkinina",
     "project_type": "web",
