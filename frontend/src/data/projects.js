@@ -1,5 +1,228 @@
 const projects = [
   {
+    "id": 9,
+    "title": "PharmaGest",
+    "project_type": "web",
+    "slug": "pharmagest",
+    "short_description": "Application web de gestion de pharmacie : caisse, ventes et reçus, stock, fournisseurs, clients, inventaire, péremptions, alertes et statistiques, avec journal d'audit.",
+    "description": "PharmaGest est une application web complète de gestion de pharmacie développée avec Django (Python).\n\nElle centralise toute l'activité de l'officine dans un tableau de bord clair :\n\n• CAISSE — recherche et scan des médicaments, panier, modes de paiement, encaissement et génération de reçus.\n• VENTES & REÇUS — historique des transactions, retours et traçabilité.\n• CATALOGUE — médicaments (prix, photo, catégorie, laboratoire, code-barres), catégories et gestion du stock par lot.\n• CLIENTS & FOURNISSEURS — carnets d'adresses, contacts et approvisionnement.\n• STOCK & INVENTAIRE — quantités théoriques, inventaire physique, écarts et dates de péremption.\n• ALERTES — stocks faibles, produits épuisés et péremptions proches.\n• RAPPORTS & STATISTIQUES — ventes des 7 derniers jours, recettes, meilleurs produits et répartition du catalogue.\n• SÉCURITÉ — rôles utilisateurs et journal d'audit horodaté des opérations sensibles.\n\nL'interface responsive repose sur un thème vert/menthe, des graphiques dynamiques et une navigation latérale par modules.",
+    "thumbnail": "/projects/pharmagest/thumbnail.webp",
+    "technologies": [
+      {
+        "id": 1090,
+        "name": "Python",
+        "order": 0
+      },
+      {
+        "id": 1091,
+        "name": "Django",
+        "order": 1
+      },
+      {
+        "id": 1092,
+        "name": "SQLite",
+        "order": 2
+      },
+      {
+        "id": 1093,
+        "name": "HTML/CSS",
+        "order": 3
+      },
+      {
+        "id": 1094,
+        "name": "JavaScript",
+        "order": 4
+      },
+      {
+        "id": 1095,
+        "name": "Chart.js",
+        "order": 5
+      }
+    ],
+    "role": "Développeur Full-Stack",
+    "client": "Projet personnel",
+    "demo_url": null,
+    "github_url": null,
+    "project_url": null,
+    "year": 2026,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": true,
+    "tags": "python, django, pharmacie, gestion de stock, caisse, inventaire, fournisseurs, web",
+    "created_at": "2026-11-13 09:00:00",
+    "updated_at": "2026-11-13 09:00:00",
+    "images": [
+      {
+        "id": 901,
+        "image": "/projects/pharmagest/gallery-1.webp",
+        "caption": "Tableau de bord — indicateurs, ventes et répartition du catalogue",
+        "order": 0
+      },
+      {
+        "id": 902,
+        "image": "/projects/pharmagest/gallery-2.webp",
+        "caption": "Caisse — recherche, panier et encaissement",
+        "order": 1
+      },
+      {
+        "id": 903,
+        "image": "/projects/pharmagest/gallery-3.webp",
+        "caption": "Catalogue des médicaments — prix, stock et catégories",
+        "order": 2
+      },
+      {
+        "id": 904,
+        "image": "/projects/pharmagest/gallery-4.webp",
+        "caption": "Clients — carnet et coordonnées",
+        "order": 3
+      },
+      {
+        "id": 905,
+        "image": "/projects/pharmagest/gallery-5.webp",
+        "caption": "Fournisseurs — partenaires et approvisionnement",
+        "order": 4
+      },
+      {
+        "id": 906,
+        "image": "/projects/pharmagest/gallery-6.webp",
+        "caption": "Inventaire physique — lots, péremptions et écarts",
+        "order": 5
+      },
+      {
+        "id": 907,
+        "image": "/projects/pharmagest/gallery-7.webp",
+        "caption": "Journal d'audit — traçabilité des opérations",
+        "order": 6
+      },
+      {
+        "id": 908,
+        "image": "/projects/pharmagest/gallery-8.webp",
+        "caption": "Sécurité — changement de mot de passe",
+        "order": 7
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "VolyLegume",
+    "project_type": "web",
+    "slug": "voly-legume",
+    "short_description": "Application web de gestion d'exploitation maraîchère : parcelles géolocalisées (2D/3D), campagnes, activités, irrigation, stocks récoltés, finances, rôles et journal d'audit.",
+    "description": "VolyLegume est une application web de gestion d'exploitation maraîchère développée avec Laravel (PHP).\n\nElle réunit toute la ferme dans un espace clair et vivant :\n\n• TABLEAU DE BORD — dépenses, recettes, marge simplifiée, campagnes en cours, réalisation prévue/réalisée et stock récolté disponible.\n• PLAN — cartographie des parcelles en GeoJSON, superposition sur imagerie satellite/OpenStreetMap, vues 2D et extrusion 3D, alertes de retard et de blocage.\n• PARCELLES & CAMPAGNES — surfaces, cultures (tomate, carotte, chou, laitue...), statuts et export CSV.\n• ACTIVITÉS & AGENDA — semis, repiquage, entretien, traitements, fertilisation et récoltes dans un calendrier.\n• IRRIGATION & EAU — suivi des arrosages par parcelle et comparaison entre campagnes.\n• STOCK RÉCOLTÉ — lots, mouvements et seuils critiques.\n• FINANCES — revenus, dépenses et rentabilité de l'exploitation.\n• RÔLES — administrateur, responsable et agent/technicien avec des accès adaptés.\n• RESSOURCES — tutoriels vidéo et guides pas à pas pour les cultures.\n• JOURNAL D'AUDIT — historique des opérations sensibles et des accès refusés.\n\nL'interface responsive propose un thème maraîcher vert, un mode clair/sombre et une navigation latérale par module.",
+    "thumbnail": "/projects/voly-legume/thumbnail.webp",
+    "technologies": [
+      {
+        "id": 1100,
+        "name": "PHP",
+        "order": 0
+      },
+      {
+        "id": 1101,
+        "name": "Laravel",
+        "order": 1
+      },
+      {
+        "id": 1102,
+        "name": "MySQL",
+        "order": 2
+      },
+      {
+        "id": 1103,
+        "name": "Blade",
+        "order": 3
+      },
+      {
+        "id": 1104,
+        "name": "Tailwind CSS",
+        "order": 4
+      },
+      {
+        "id": 1105,
+        "name": "JavaScript",
+        "order": 5
+      },
+      {
+        "id": 1106,
+        "name": "GeoJSON",
+        "order": 6
+      }
+    ],
+    "role": "Développeur Full-Stack",
+    "client": "Projet personnel",
+    "demo_url": "https://volylegume.onrender.com",
+    "github_url": null,
+    "project_url": null,
+    "year": 2026,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": true,
+    "tags": "php, laravel, maraîchage, agriculture, geojson, irrigation, gestion de stock, web",
+    "created_at": "2026-11-13 09:00:00",
+    "updated_at": "2026-11-13 09:00:00",
+    "images": [
+      {
+        "id": 1001,
+        "image": "/projects/voly-legume/gallery-1.webp",
+        "caption": "Tableau de bord — dépenses, recettes et marge",
+        "order": 0
+      },
+      {
+        "id": 1002,
+        "image": "/projects/voly-legume/gallery-2.webp",
+        "caption": "Connexion — rôles administrateur, responsable et agent",
+        "order": 1
+      },
+      {
+        "id": 1003,
+        "image": "/projects/voly-legume/gallery-3.webp",
+        "caption": "Plan de la ferme — parcelles 2D/3D et alertes",
+        "order": 2
+      },
+      {
+        "id": 1004,
+        "image": "/projects/voly-legume/gallery-4.webp",
+        "caption": "Récoltes — suivi par parcelle et par campagne",
+        "order": 3
+      },
+      {
+        "id": 1005,
+        "image": "/projects/voly-legume/gallery-5.webp",
+        "caption": "Campagnes — cultures, statuts et export CSV",
+        "order": 4
+      },
+      {
+        "id": 1006,
+        "image": "/projects/voly-legume/gallery-6.webp",
+        "caption": "Agenda — activités, traitements et récoltes",
+        "order": 5
+      },
+      {
+        "id": 1007,
+        "image": "/projects/voly-legume/gallery-7.webp",
+        "caption": "Irrigation & eau — suivi des arrosages",
+        "order": 6
+      },
+      {
+        "id": 1008,
+        "image": "/projects/voly-legume/gallery-8.webp",
+        "caption": "Ressources & tutoriels — guides et vidéos",
+        "order": 7
+      },
+      {
+        "id": 1009,
+        "image": "/projects/voly-legume/gallery-9.webp",
+        "caption": "Journal d'audit — traçabilité des opérations",
+        "order": 8
+      },
+      {
+        "id": 1010,
+        "image": "/projects/voly-legume/gallery-10.webp",
+        "caption": "Alertes — notifications de l'exploitation",
+        "order": 9
+      }
+    ]
+  },
+  {
     "id": 3,
     "title": "Vente Fictive",
     "project_type": "desktop",

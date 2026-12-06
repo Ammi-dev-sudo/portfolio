@@ -20,7 +20,7 @@ Portfolio développé avec **React + Vite** (frontend). Les projets sont désorm
 - Langues : français (courant), anglais (intermédiaire), malagasy (natif)
 - Nationalité : Malagasy (drapeau affiché discrètement dans le Hero)
 - Technologies : Java, Java EE, Python, PHP, SQL, React, React Native, Django, MySQL, SQLite, PostgreSQL, Git/GitHub, Merise/UML, MVC/DAO
-- Projets : Tantsaha Connecte, Taxiko, Rencontre des Samy Tia, Énergie de bâtiment, Vente Fictive, Biblio, Portfolio
+- Projets : PharmaGest, VolyLegume, Tantsaha Connecte, Taxiko, Rencontre des Samy Tia, Énergie de bâtiment, Vente Fictive, Biblio, Portfolio
 
 ## Stack
 - **Frontend** : React 19 + Vite + Tailwind CSS 4 + React Router DOM
