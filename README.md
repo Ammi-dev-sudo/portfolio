@@ -1,6 +1,6 @@
 # Portfolio - ANDRIAMANANA Ammi Joda
 
-Portfolio full-stack développé avec **React + Vite** (frontend) et **Django REST Framework** (backend). Permet d'ajouter des projets directement depuis l'administration Django.
+Portfolio développé avec **React + Vite** (frontend). Les projets sont désormais **intégrés en statique** dans le frontend : le site s'affiche même sans backend, ce qui évite toute panne liée à Render. Le backend Django reste présent dans le dépôt mais n'est plus nécessaire à l'affichage.
 
 ## Fonctionnalités
 - Mode clair, sombre ou automatique (suit le thème de l'ordinateur), mémorisé dans le navigateur.
@@ -94,18 +94,19 @@ Renseigne `VITE_FACEBOOK_URL` avec l'URL complète de ton profil Facebook dans `
 VITE_FACEBOOK_URL=https://www.facebook.com/ton-profil
 ```
 
-## Ajouter des projets
+## Projets en statique (sans backend)
 
-1. Connecte-toi sur `http://localhost:8000/admin/`
-2. Va dans **Projets > Projets** → **Ajouter un projet**
-3. Remplis : Titre, Description courte/complète, Thumbnail, Technologies, Liens (demo/github), Année, etc.
-4. Ajoute des images dans **Galerie d'images** (inline)
-5. Coche **Publié** et/ou **Projet mis en avant**
-6. Enregistre
+Les projets sont lus depuis `frontend/src/data/projects.js`. Les images correspondantes sont dans `frontend/public/projects/<slug>/`. Le site est donc 100 % statique et gratuitement hébergé sur Vercel, sans appel à l'API.
 
-Les projets s'affichent automatiquement sur le frontend.
+Pour modifier un projet :
 
-**Astuce** : Utilise **Importer/Exporter** (django-import-export) pour importer un fichier CSV/JSON/XLSX avec tes projets.
+1. Édite l'objet correspondant dans `frontend/src/data/projects.js` (titre, description, liens, technologies, images...).
+2. Place/modifie les images dans `frontend/public/projects/<slug>/`.
+3. `npm run build` puis pousse sur `main` : Vercel redéploie automatiquement.
+
+### Ancienne gestion via Django Admin (facultatif)
+
+Le backend Django (`backend/`) et son admin existent toujours si tu veux gérer les projets en base. Dans ce cas, il faut exporter les données vers `frontend/src/data/projects.js` (ou utiliser l'API) : le frontend actuel ne dépend plus de l'API.
 
 ## Contact
 
@@ -174,8 +175,8 @@ Variables utiles :
 1. Sur [vercel.com](https://vercel.com) : **Add New > Project**, importe le repo.
 2. **Root Directory** : `frontend`.
 3. Framework : Vite (détecté). Build : `npm run build`, Output : `dist`.
-4. Variables d'environnement : `VITE_API_URL=https://<service>.onrender.com` (sans `/api`) et `VITE_FACEBOOK_URL=https://www.facebook.com/ton-profil`.
-5. Déploie, puis reporte l'URL Vercel dans `FRONTEND_URL` sur Render et redéploie le backend.
+4. Variables d'environnement : seule `VITE_FACEBOOK_URL=https://www.facebook.com/ton-profil` est utile (facultatif). `VITE_API_URL` n'est plus nécessaire puisque les projets sont statiques.
+5. Déploie. Le frontend fonctionne sans backend Render.
 
 ### 3) Vérifications après déploiement
 

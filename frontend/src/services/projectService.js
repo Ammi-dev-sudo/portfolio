@@ -1,43 +1,52 @@
-const API_URL = (
-  import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
-).replace(/\/+$/, '')
-const PROJECTS_URL = `${API_URL}/api/projects`
+import projects from '../data/projects'
 
-async function request(path) {
-  const response = await fetch(`${PROJECTS_URL}${path}`)
+function applyFilters(list, filters = {}) {
+  let result = [...list]
 
-  if (!response.ok) {
-    const error = new Error(
-      `Erreur API (${response.status}): ${response.statusText || 'requête impossible'}`
-    )
-    error.status = response.status
-    throw error
+  const { type, technology, featured } = filters
+
+  if (type) {
+    result = result.filter((project) => project.project_type === type)
   }
 
-  return response.json()
+  if (technology) {
+    const needle = String(technology).toLowerCase()
+    result = result.filter((project) =>
+      (project.technologies || []).some((tech) => tech.name.toLowerCase() === needle)
+    )
+  }
+
+  if (featured === true || featured === 'true' || featured === 'True' || featured === '1') {
+    result = result.filter((project) => project.is_featured)
+  }
+
+  return result
 }
 
 export async function getProjects(filters = {}) {
-  const params = new URLSearchParams()
-
-  Object.entries(filters).forEach(([key, value]) => {
-    if (value !== undefined && value !== null && value !== '') {
-      params.set(key, String(value))
-    }
-  })
-
-  const query = params.toString()
-  const data = await request(`/${query ? `?${query}` : ''}`)
-
-  return data.results || data
+  return applyFilters(projects, filters)
 }
 
 export async function getProjectBySlug(slug) {
-  return request(`/${encodeURIComponent(slug)}/`)
+  const project = projects.find((item) => item.slug === slug)
+
+  if (!project) {
+    const error = new Error('Projet introuvable')
+    error.status = 404
+    throw error
+  }
+
+  return project
 }
 
 export async function getTechnologies() {
-  const data = await request('/technologies/')
+  const seen = new Map()
 
-  return data.results || data
+  projects.forEach((project) => {
+    ;(project.technologies || []).forEach((tech) => {
+      if (!seen.has(tech.id)) seen.set(tech.id, tech)
+    })
+  })
+
+  return [...seen.values()].sort((a, b) => a.order - b.order || a.name.localeCompare(b.name))
 }
