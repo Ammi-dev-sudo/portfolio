@@ -1,150 +1,224 @@
 const projects = [
   {
-    "id": 12,
-    "title": "LivreoAty",
+    "id": 10,
+    "title": "VolyLegume",
     "project_type": "web",
-    "slug": "livreoaty",
-    "short_description": "Plateforme de gestion et de suivi des livraisons : commandes, affectation des livreurs, suivi GPS, incidents, tarification et analyses.",
-    "description": "LivreoAty est une plateforme complète de gestion et de suivi des livraisons à Antananarivo, avec une interface Angular 22 et une API REST Spring Boot.\n\nElle couvre l'ensemble du cycle de livraison :\n\n• COMMANDE EN LIGNE — catalogue produits, panier, adresses, estimation du tarif et création de la commande.\n• TABLEAU DE BORD — commandes, livraisons réussies, clients, livreurs actifs, évolution des livraisons et carte des missions.\n• COMMANDES — registre filtrable, priorités, statuts, affectation des livreurs et détail avec historique de suivi.\n• FLOTTE — disponibilité des livreurs, zones, véhicules, capacités et charge en cours.\n• SUIVI EN DIRECT — itinéraires et missions sur carte interactive Leaflet/OpenStreetMap, actualisation automatique.\n• INCIDENTS — signalement, priorité, affectation et résolution avec traçabilité.\n• CLIENTS ET ENTREPRISES — synthèse des clients, volumes et dernières commandes.\n• TARIFICATION — forfait de base, prix au kilomètre, au kilogramme et au mètre cube, majorations et règles opérationnelles.\n• ANALYSES — chiffre d'affaires, volumes, taux de réussite, délais, revenus par livreur et indicateurs opérationnels.\n• SÉCURITÉ — authentification HTTP Basic et rôles Administrateur, Manager, Opérateur, Client, Entreprise et Livreur, avec accès restreint par écran.\n\nL'interface responsive propose un thème clair/sombre soigné, des tableaux opérationnels et des cartes interactives pour le pilotage quotidien des livraisons.",
-    "thumbnail": "/projects/livreoaty/thumbnail.webp",
+    "slug": "voly-legume",
+    "short_description": "Application web de gestion d'exploitation maraîchère : parcelles géolocalisées (2D/3D), campagnes, activités, irrigation, stocks récoltés, finances, rôles et journal d'audit.",
+    "description": "VolyLegume est une application web de gestion d'exploitation maraîchère développée avec Laravel (PHP).\n\nElle réunit toute la ferme dans un espace clair et vivant :\n\n• TABLEAU DE BORD — dépenses, recettes, marge simplifiée, campagnes en cours, réalisation prévue/réalisée et stock récolté disponible.\n• PLAN — cartographie des parcelles en GeoJSON, superposition sur imagerie satellite/OpenStreetMap, vues 2D et extrusion 3D, alertes de retard et de blocage.\n• PARCELLES & CAMPAGNES — surfaces, cultures (tomate, carotte, chou, laitue...), statuts et export CSV.\n• ACTIVITÉS & AGENDA — semis, repiquage, entretien, traitements, fertilisation et récoltes dans un calendrier.\n• IRRIGATION & EAU — suivi des arrosages par parcelle et comparaison entre campagnes.\n• STOCK RÉCOLTÉ — lots, mouvements et seuils critiques.\n• FINANCES — revenus, dépenses et rentabilité de l'exploitation.\n• RÔLES — administrateur, responsable et agent/technicien avec des accès adaptés.\n• RESSOURCES — tutoriels vidéo et guides pas à pas pour les cultures.\n• JOURNAL D'AUDIT — historique des opérations sensibles et des accès refusés.\n\nL'interface responsive propose un thème maraîcher vert, un mode clair/sombre et une navigation latérale par module.",
+    "thumbnail": "/projects/voly-legume/thumbnail.webp",
     "technologies": [
       {
-        "id": 1210,
-        "name": "Angular",
+        "id": 1100,
+        "name": "PHP",
         "order": 0
       },
       {
-        "id": 1211,
-        "name": "TypeScript",
+        "id": 1101,
+        "name": "Laravel",
         "order": 1
       },
       {
-        "id": 1212,
-        "name": "RxJS",
+        "id": 1102,
+        "name": "MySQL",
         "order": 2
       },
       {
-        "id": 1213,
-        "name": "Leaflet",
+        "id": 1103,
+        "name": "Blade",
         "order": 3
       },
       {
-        "id": 1214,
-        "name": "HTML/CSS",
+        "id": 1104,
+        "name": "Tailwind CSS",
         "order": 4
       },
       {
-        "id": 1215,
-        "name": "Spring Boot",
+        "id": 1105,
+        "name": "JavaScript",
         "order": 5
       },
       {
-        "id": 1216,
-        "name": "Java",
+        "id": 1106,
+        "name": "GeoJSON",
         "order": 6
-      },
-      {
-        "id": 1217,
-        "name": "API REST",
-        "order": 7
       }
     ],
     "role": "Développeur Full-Stack",
-    "client": "Projet scolaire (TPE)",
-    "demo_url": "https://livreoaty.vercel.app",
-    "github_url": "https://github.com/Ammi-dev-sudo/LivreoAty",
+    "client": "Projet personnel",
+    "demo_url": "https://volylegume.onrender.com",
+    "github_url": null,
     "project_url": null,
     "year": 2026,
     "start_date": null,
     "end_date": null,
     "is_featured": true,
-    "tags": "angular, typescript, spring boot, java, leaflet, livraison, logistique, suivi gps, dashboard, web",
-    "created_at": "2026-12-06 17:18:00",
-    "updated_at": "2026-12-06 17:18:00",
+    "tags": "php, laravel, maraîchage, agriculture, geojson, irrigation, gestion de stock, web",
+    "created_at": "2026-11-13 09:00:00",
+    "updated_at": "2026-11-13 09:00:00",
     "images": [
       {
-        "id": 1203,
-        "image": "/projects/livreoaty/gallery-1.webp",
-        "caption": "Tableau de bord — indicateurs et évolution des livraisons",
+        "id": 1001,
+        "image": "/projects/voly-legume/gallery-1.webp",
+        "caption": "Tableau de bord — dépenses, recettes et marge",
         "order": 0
       },
       {
-        "id": 1201,
-        "image": "/projects/livreoaty/gallery-2.webp",
-        "caption": "Page d'accueil — présentation du service de livraison",
+        "id": 1002,
+        "image": "/projects/voly-legume/gallery-2.webp",
+        "caption": "Connexion — rôles administrateur, responsable et agent",
         "order": 1
       },
       {
-        "id": 1202,
-        "image": "/projects/livreoaty/gallery-3.webp",
-        "caption": "Connexion — comptes de démonstration par rôle",
+        "id": 1003,
+        "image": "/projects/voly-legume/gallery-3.webp",
+        "caption": "Plan de la ferme — parcelles 2D/3D et alertes",
         "order": 2
       },
       {
-        "id": 1204,
-        "image": "/projects/livreoaty/gallery-4.webp",
-        "caption": "Tableau de bord — commandes récentes et missions en direct",
+        "id": 1004,
+        "image": "/projects/voly-legume/gallery-4.webp",
+        "caption": "Récoltes — suivi par parcelle et par campagne",
         "order": 3
       },
       {
-        "id": 1207,
-        "image": "/projects/livreoaty/gallery-5.webp",
-        "caption": "Commandes — registre opérationnel et actions",
+        "id": 1005,
+        "image": "/projects/voly-legume/gallery-5.webp",
+        "caption": "Campagnes — cultures, statuts et export CSV",
         "order": 4
       },
       {
-        "id": 1210,
-        "image": "/projects/livreoaty/gallery-6.webp",
-        "caption": "Suivi en direct — itinéraires et missions sur carte",
+        "id": 1006,
+        "image": "/projects/voly-legume/gallery-6.webp",
+        "caption": "Agenda — activités, traitements et récoltes",
         "order": 5
       },
       {
-        "id": 1208,
-        "image": "/projects/livreoaty/gallery-7.webp",
-        "caption": "Livreurs — disponibilité, zones et capacités de la flotte",
+        "id": 1007,
+        "image": "/projects/voly-legume/gallery-7.webp",
+        "caption": "Irrigation & eau — suivi des arrosages",
         "order": 6
       },
       {
-        "id": 1209,
-        "image": "/projects/livreoaty/gallery-8.webp",
-        "caption": "Incidents — signalements, priorités et résolution",
+        "id": 1008,
+        "image": "/projects/voly-legume/gallery-8.webp",
+        "caption": "Ressources & tutoriels — guides et vidéos",
         "order": 7
       },
       {
-        "id": 1205,
-        "image": "/projects/livreoaty/gallery-9.webp",
-        "caption": "Analyses — chiffre d'affaires, volumes et taux de réussite",
+        "id": 1009,
+        "image": "/projects/voly-legume/gallery-9.webp",
+        "caption": "Journal d'audit — traçabilité des opérations",
         "order": 8
       },
       {
-        "id": 1206,
-        "image": "/projects/livreoaty/gallery-10.webp",
-        "caption": "Analyses — revenus par livreur et derniers incidents",
+        "id": 1010,
+        "image": "/projects/voly-legume/gallery-10.webp",
+        "caption": "Alertes — notifications de l'exploitation",
         "order": 9
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "PharmaGest",
+    "project_type": "web",
+    "slug": "pharmagest",
+    "short_description": "Application web de gestion de pharmacie : caisse, ventes et reçus, stock, fournisseurs, clients, inventaire, péremptions, alertes et statistiques, avec journal d'audit.",
+    "description": "PharmaGest est une application web complète de gestion de pharmacie développée avec Django (Python).\n\nElle centralise toute l'activité de l'officine dans un tableau de bord clair :\n\n• CAISSE — recherche et scan des médicaments, panier, modes de paiement, encaissement et génération de reçus.\n• VENTES & REÇUS — historique des transactions, retours et traçabilité.\n• CATALOGUE — médicaments (prix, photo, catégorie, laboratoire, code-barres), catégories et gestion du stock par lot.\n• CLIENTS & FOURNISSEURS — carnets d'adresses, contacts et approvisionnement.\n• STOCK & INVENTAIRE — quantités théoriques, inventaire physique, écarts et dates de péremption.\n• ALERTES — stocks faibles, produits épuisés et péremptions proches.\n• RAPPORTS & STATISTIQUES — ventes des 7 derniers jours, recettes, meilleurs produits et répartition du catalogue.\n• SÉCURITÉ — rôles utilisateurs et journal d'audit horodaté des opérations sensibles.\n\nL'interface responsive repose sur un thème vert/menthe, des graphiques dynamiques et une navigation latérale par modules.",
+    "thumbnail": "/projects/pharmagest/thumbnail.webp",
+    "technologies": [
+      {
+        "id": 1090,
+        "name": "Python",
+        "order": 0
       },
       {
-        "id": 1211,
-        "image": "/projects/livreoaty/gallery-11.webp",
-        "caption": "Catalogue — produits et ajout au panier",
-        "order": 10
+        "id": 1091,
+        "name": "Django",
+        "order": 1
       },
       {
-        "id": 1212,
-        "image": "/projects/livreoaty/gallery-12.webp",
-        "caption": "Panier — préparation de commande et estimation",
-        "order": 11
+        "id": 1092,
+        "name": "SQLite",
+        "order": 2
       },
       {
-        "id": 1213,
-        "image": "/projects/livreoaty/gallery-13.webp",
-        "caption": "Clients — synthèse des clients et commerces",
-        "order": 12
+        "id": 1093,
+        "name": "HTML/CSS",
+        "order": 3
       },
       {
-        "id": 1214,
-        "image": "/projects/livreoaty/gallery-14.webp",
-        "caption": "Tarification — socle de calcul et règles opérationnelles",
-        "order": 13
+        "id": 1094,
+        "name": "JavaScript",
+        "order": 4
+      },
+      {
+        "id": 1095,
+        "name": "Chart.js",
+        "order": 5
+      }
+    ],
+    "role": "Développeur Full-Stack",
+    "client": "Projet personnel",
+    "demo_url": null,
+    "github_url": null,
+    "project_url": null,
+    "year": 2026,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": true,
+    "tags": "python, django, pharmacie, gestion de stock, caisse, inventaire, fournisseurs, web",
+    "created_at": "2026-11-13 09:00:00",
+    "updated_at": "2026-11-13 09:00:00",
+    "images": [
+      {
+        "id": 901,
+        "image": "/projects/pharmagest/gallery-1.webp",
+        "caption": "Tableau de bord — indicateurs, ventes et répartition du catalogue",
+        "order": 0
+      },
+      {
+        "id": 902,
+        "image": "/projects/pharmagest/gallery-2.webp",
+        "caption": "Caisse — recherche, panier et encaissement",
+        "order": 1
+      },
+      {
+        "id": 903,
+        "image": "/projects/pharmagest/gallery-3.webp",
+        "caption": "Catalogue des médicaments — prix, stock et catégories",
+        "order": 2
+      },
+      {
+        "id": 904,
+        "image": "/projects/pharmagest/gallery-4.webp",
+        "caption": "Clients — carnet et coordonnées",
+        "order": 3
+      },
+      {
+        "id": 905,
+        "image": "/projects/pharmagest/gallery-5.webp",
+        "caption": "Fournisseurs — partenaires et approvisionnement",
+        "order": 4
+      },
+      {
+        "id": 906,
+        "image": "/projects/pharmagest/gallery-6.webp",
+        "caption": "Inventaire physique — lots, péremptions et écarts",
+        "order": 5
+      },
+      {
+        "id": 907,
+        "image": "/projects/pharmagest/gallery-7.webp",
+        "caption": "Journal d'audit — traçabilité des opérations",
+        "order": 6
+      },
+      {
+        "id": 908,
+        "image": "/projects/pharmagest/gallery-8.webp",
+        "caption": "Sécurité — changement de mot de passe",
+        "order": 7
       }
     ]
   },
@@ -288,286 +362,6 @@ const projects = [
     ]
   },
   {
-    "id": 9,
-    "title": "PharmaGest",
-    "project_type": "web",
-    "slug": "pharmagest",
-    "short_description": "Application web de gestion de pharmacie : caisse, ventes et reçus, stock, fournisseurs, clients, inventaire, péremptions, alertes et statistiques, avec journal d'audit.",
-    "description": "PharmaGest est une application web complète de gestion de pharmacie développée avec Django (Python).\n\nElle centralise toute l'activité de l'officine dans un tableau de bord clair :\n\n• CAISSE — recherche et scan des médicaments, panier, modes de paiement, encaissement et génération de reçus.\n• VENTES & REÇUS — historique des transactions, retours et traçabilité.\n• CATALOGUE — médicaments (prix, photo, catégorie, laboratoire, code-barres), catégories et gestion du stock par lot.\n• CLIENTS & FOURNISSEURS — carnets d'adresses, contacts et approvisionnement.\n• STOCK & INVENTAIRE — quantités théoriques, inventaire physique, écarts et dates de péremption.\n• ALERTES — stocks faibles, produits épuisés et péremptions proches.\n• RAPPORTS & STATISTIQUES — ventes des 7 derniers jours, recettes, meilleurs produits et répartition du catalogue.\n• SÉCURITÉ — rôles utilisateurs et journal d'audit horodaté des opérations sensibles.\n\nL'interface responsive repose sur un thème vert/menthe, des graphiques dynamiques et une navigation latérale par modules.",
-    "thumbnail": "/projects/pharmagest/thumbnail.webp",
-    "technologies": [
-      {
-        "id": 1090,
-        "name": "Python",
-        "order": 0
-      },
-      {
-        "id": 1091,
-        "name": "Django",
-        "order": 1
-      },
-      {
-        "id": 1092,
-        "name": "SQLite",
-        "order": 2
-      },
-      {
-        "id": 1093,
-        "name": "HTML/CSS",
-        "order": 3
-      },
-      {
-        "id": 1094,
-        "name": "JavaScript",
-        "order": 4
-      },
-      {
-        "id": 1095,
-        "name": "Chart.js",
-        "order": 5
-      }
-    ],
-    "role": "Développeur Full-Stack",
-    "client": "Projet personnel",
-    "demo_url": null,
-    "github_url": null,
-    "project_url": null,
-    "year": 2026,
-    "start_date": null,
-    "end_date": null,
-    "is_featured": true,
-    "tags": "python, django, pharmacie, gestion de stock, caisse, inventaire, fournisseurs, web",
-    "created_at": "2026-11-13 09:00:00",
-    "updated_at": "2026-11-13 09:00:00",
-    "images": [
-      {
-        "id": 901,
-        "image": "/projects/pharmagest/gallery-1.webp",
-        "caption": "Tableau de bord — indicateurs, ventes et répartition du catalogue",
-        "order": 0
-      },
-      {
-        "id": 902,
-        "image": "/projects/pharmagest/gallery-2.webp",
-        "caption": "Caisse — recherche, panier et encaissement",
-        "order": 1
-      },
-      {
-        "id": 903,
-        "image": "/projects/pharmagest/gallery-3.webp",
-        "caption": "Catalogue des médicaments — prix, stock et catégories",
-        "order": 2
-      },
-      {
-        "id": 904,
-        "image": "/projects/pharmagest/gallery-4.webp",
-        "caption": "Clients — carnet et coordonnées",
-        "order": 3
-      },
-      {
-        "id": 905,
-        "image": "/projects/pharmagest/gallery-5.webp",
-        "caption": "Fournisseurs — partenaires et approvisionnement",
-        "order": 4
-      },
-      {
-        "id": 906,
-        "image": "/projects/pharmagest/gallery-6.webp",
-        "caption": "Inventaire physique — lots, péremptions et écarts",
-        "order": 5
-      },
-      {
-        "id": 907,
-        "image": "/projects/pharmagest/gallery-7.webp",
-        "caption": "Journal d'audit — traçabilité des opérations",
-        "order": 6
-      },
-      {
-        "id": 908,
-        "image": "/projects/pharmagest/gallery-8.webp",
-        "caption": "Sécurité — changement de mot de passe",
-        "order": 7
-      }
-    ]
-  },
-  {
-    "id": 10,
-    "title": "VolyLegume",
-    "project_type": "web",
-    "slug": "voly-legume",
-    "short_description": "Application web de gestion d'exploitation maraîchère : parcelles géolocalisées (2D/3D), campagnes, activités, irrigation, stocks récoltés, finances, rôles et journal d'audit.",
-    "description": "VolyLegume est une application web de gestion d'exploitation maraîchère développée avec Laravel (PHP).\n\nElle réunit toute la ferme dans un espace clair et vivant :\n\n• TABLEAU DE BORD — dépenses, recettes, marge simplifiée, campagnes en cours, réalisation prévue/réalisée et stock récolté disponible.\n• PLAN — cartographie des parcelles en GeoJSON, superposition sur imagerie satellite/OpenStreetMap, vues 2D et extrusion 3D, alertes de retard et de blocage.\n• PARCELLES & CAMPAGNES — surfaces, cultures (tomate, carotte, chou, laitue...), statuts et export CSV.\n• ACTIVITÉS & AGENDA — semis, repiquage, entretien, traitements, fertilisation et récoltes dans un calendrier.\n• IRRIGATION & EAU — suivi des arrosages par parcelle et comparaison entre campagnes.\n• STOCK RÉCOLTÉ — lots, mouvements et seuils critiques.\n• FINANCES — revenus, dépenses et rentabilité de l'exploitation.\n• RÔLES — administrateur, responsable et agent/technicien avec des accès adaptés.\n• RESSOURCES — tutoriels vidéo et guides pas à pas pour les cultures.\n• JOURNAL D'AUDIT — historique des opérations sensibles et des accès refusés.\n\nL'interface responsive propose un thème maraîcher vert, un mode clair/sombre et une navigation latérale par module.",
-    "thumbnail": "/projects/voly-legume/thumbnail.webp",
-    "technologies": [
-      {
-        "id": 1100,
-        "name": "PHP",
-        "order": 0
-      },
-      {
-        "id": 1101,
-        "name": "Laravel",
-        "order": 1
-      },
-      {
-        "id": 1102,
-        "name": "MySQL",
-        "order": 2
-      },
-      {
-        "id": 1103,
-        "name": "Blade",
-        "order": 3
-      },
-      {
-        "id": 1104,
-        "name": "Tailwind CSS",
-        "order": 4
-      },
-      {
-        "id": 1105,
-        "name": "JavaScript",
-        "order": 5
-      },
-      {
-        "id": 1106,
-        "name": "GeoJSON",
-        "order": 6
-      }
-    ],
-    "role": "Développeur Full-Stack",
-    "client": "Projet personnel",
-    "demo_url": "https://volylegume.onrender.com",
-    "github_url": null,
-    "project_url": null,
-    "year": 2026,
-    "start_date": null,
-    "end_date": null,
-    "is_featured": true,
-    "tags": "php, laravel, maraîchage, agriculture, geojson, irrigation, gestion de stock, web",
-    "created_at": "2026-11-13 09:00:00",
-    "updated_at": "2026-11-13 09:00:00",
-    "images": [
-      {
-        "id": 1001,
-        "image": "/projects/voly-legume/gallery-1.webp",
-        "caption": "Tableau de bord — dépenses, recettes et marge",
-        "order": 0
-      },
-      {
-        "id": 1002,
-        "image": "/projects/voly-legume/gallery-2.webp",
-        "caption": "Connexion — rôles administrateur, responsable et agent",
-        "order": 1
-      },
-      {
-        "id": 1003,
-        "image": "/projects/voly-legume/gallery-3.webp",
-        "caption": "Plan de la ferme — parcelles 2D/3D et alertes",
-        "order": 2
-      },
-      {
-        "id": 1004,
-        "image": "/projects/voly-legume/gallery-4.webp",
-        "caption": "Récoltes — suivi par parcelle et par campagne",
-        "order": 3
-      },
-      {
-        "id": 1005,
-        "image": "/projects/voly-legume/gallery-5.webp",
-        "caption": "Campagnes — cultures, statuts et export CSV",
-        "order": 4
-      },
-      {
-        "id": 1006,
-        "image": "/projects/voly-legume/gallery-6.webp",
-        "caption": "Agenda — activités, traitements et récoltes",
-        "order": 5
-      },
-      {
-        "id": 1007,
-        "image": "/projects/voly-legume/gallery-7.webp",
-        "caption": "Irrigation & eau — suivi des arrosages",
-        "order": 6
-      },
-      {
-        "id": 1008,
-        "image": "/projects/voly-legume/gallery-8.webp",
-        "caption": "Ressources & tutoriels — guides et vidéos",
-        "order": 7
-      },
-      {
-        "id": 1009,
-        "image": "/projects/voly-legume/gallery-9.webp",
-        "caption": "Journal d'audit — traçabilité des opérations",
-        "order": 8
-      },
-      {
-        "id": 1010,
-        "image": "/projects/voly-legume/gallery-10.webp",
-        "caption": "Alertes — notifications de l'exploitation",
-        "order": 9
-      }
-    ]
-  },
-  {
-    "id": 3,
-    "title": "Vente Fictive",
-    "project_type": "desktop",
-    "slug": "vente-fictive",
-    "short_description": "Application desktop de gestion commerciale en Python/PyQt6 : stock, clients et ventes gérés via une interface à onglets avec base SQLite.",
-    "description": "Vente Fictive est une application de bureau (desktop) développée en Python avec le framework graphique PyQt6.\r\n\r\nElle permet de gérer une activité commerciale complète à travers une interface moderne à trois onglets :\r\n\r\n• STOCK — ajout, modification et suppression des produits avec catégories (Électronique, Vêtements, Alimentaire) et suivi des quantités.\r\n• CLIENTS — CRUD complet des clients (nom, prénom, email, téléphone, adresse) avec contrôle des doublons par email.\r\n• VENTES — enregistrement des ventes : sélection du client et du produit, quantité, mise à jour automatique du stock et traçabilité des transactions.\r\n\r\nL'application suit une architecture MVC stricte (Models / Views / Controllers) et utilise SQLite comme base de données. L'interface applique un thème clair épuré avec des tableaux sans bordures visibles et une navigation par onglets.",
-    "thumbnail": "/projects/vente-fictive/thumbnail.png",
-    "technologies": [
-      {
-        "id": 11,
-        "name": "MVC",
-        "order": 0
-      },
-      {
-        "id": 9,
-        "name": "PyQt6",
-        "order": 0
-      },
-      {
-        "id": 8,
-        "name": "Python",
-        "order": 0
-      },
-      {
-        "id": 10,
-        "name": "SQLite",
-        "order": 0
-      }
-    ],
-    "role": "Développeur",
-    "client": "Projet scolaire",
-    "demo_url": null,
-    "github_url": "https://github.com/Ammi-dev-sudo/Vente_fictive",
-    "project_url": null,
-    "year": 2025,
-    "start_date": null,
-    "end_date": null,
-    "is_featured": true,
-    "tags": "python, pyqt6, sqlite, mvc, desktop, gestion de stock, gestion commerciale",
-    "created_at": "2026-10-20 17:23:21.586329",
-    "updated_at": "2026-10-25 17:26:24.475159",
-    "images": [
-      {
-        "id": 6,
-        "image": "/projects/vente-fictive/gallery-1.png",
-        "caption": "Page client(Ajout et Liste des clients avec modification",
-        "order": 0
-      },
-      {
-        "id": 7,
-        "image": "/projects/vente-fictive/gallery-2.png",
-        "caption": "La page de vente",
-        "order": 0
-      }
-    ]
-  },
-  {
     "id": 8,
     "title": "Taxiko",
     "project_type": "mobile",
@@ -615,76 +409,151 @@ const projects = [
     ]
   },
   {
-    "id": 7,
-    "title": "Énergie de bâtiment",
-    "project_type": "desktop",
-    "slug": "energie-de-batiment",
-    "short_description": "Application desktop en Python et PyQt6 permettant de suivre , gérer et analyser la consomamtion électrique d'un foyer avec détection d'anomalies.",
-    "description": "Énergie de bâtiment  est une application de bureau développée en Python avec PyQt6 et SQLite. Elle permet de gérer les équipements électriques, les sources d'énergie et leurs tarifs, de suivre la consommation en temps réel, d'enregistrer l'historique, de gérer les coupures électriques et de détecter automatiquement d'éventuelles anomalies de consommation. Le projet est structuré selon une architecture MVC (Modèle-Vue-Contrôleur) pour un code clair et maintenable.",
-    "thumbnail": "/projects/energie-de-batiment/thumbnail.png",
+    "id": 12,
+    "title": "LivreoAty",
+    "project_type": "web",
+    "slug": "livreoaty",
+    "short_description": "Plateforme de gestion et de suivi des livraisons : commandes, affectation des livreurs, suivi GPS, incidents, tarification et analyses.",
+    "description": "LivreoAty est une plateforme complète de gestion et de suivi des livraisons à Antananarivo, avec une interface Angular 22 et une API REST Spring Boot.\n\nElle couvre l'ensemble du cycle de livraison :\n\n• COMMANDE EN LIGNE — catalogue produits, panier, adresses, estimation du tarif et création de la commande.\n• TABLEAU DE BORD — commandes, livraisons réussies, clients, livreurs actifs, évolution des livraisons et carte des missions.\n• COMMANDES — registre filtrable, priorités, statuts, affectation des livreurs et détail avec historique de suivi.\n• FLOTTE — disponibilité des livreurs, zones, véhicules, capacités et charge en cours.\n• SUIVI EN DIRECT — itinéraires et missions sur carte interactive Leaflet/OpenStreetMap, actualisation automatique.\n• INCIDENTS — signalement, priorité, affectation et résolution avec traçabilité.\n• CLIENTS ET ENTREPRISES — synthèse des clients, volumes et dernières commandes.\n• TARIFICATION — forfait de base, prix au kilomètre, au kilogramme et au mètre cube, majorations et règles opérationnelles.\n• ANALYSES — chiffre d'affaires, volumes, taux de réussite, délais, revenus par livreur et indicateurs opérationnels.\n• SÉCURITÉ — authentification HTTP Basic et rôles Administrateur, Manager, Opérateur, Client, Entreprise et Livreur, avec accès restreint par écran.\n\nL'interface responsive propose un thème clair/sombre soigné, des tableaux opérationnels et des cartes interactives pour le pilotage quotidien des livraisons.",
+    "thumbnail": "/projects/livreoaty/thumbnail.webp",
     "technologies": [
       {
-        "id": 11,
-        "name": "MVC",
+        "id": 1210,
+        "name": "Angular",
         "order": 0
       },
       {
-        "id": 19,
-        "name": "POO",
-        "order": 0
+        "id": 1211,
+        "name": "TypeScript",
+        "order": 1
       },
       {
-        "id": 9,
-        "name": "PyQt6",
-        "order": 0
+        "id": 1212,
+        "name": "RxJS",
+        "order": 2
       },
       {
-        "id": 8,
-        "name": "Python",
-        "order": 0
+        "id": 1213,
+        "name": "Leaflet",
+        "order": 3
       },
       {
-        "id": 10,
-        "name": "SQLite",
-        "order": 0
+        "id": 1214,
+        "name": "HTML/CSS",
+        "order": 4
+      },
+      {
+        "id": 1215,
+        "name": "Spring Boot",
+        "order": 5
+      },
+      {
+        "id": 1216,
+        "name": "Java",
+        "order": 6
+      },
+      {
+        "id": 1217,
+        "name": "API REST",
+        "order": 7
       }
     ],
     "role": "Développeur Full-Stack",
-    "client": "Projet scolaire",
-    "demo_url": null,
-    "github_url": "https://github.com/Ammi-dev-sudo/jiroandrano",
+    "client": "Projet scolaire (TPE)",
+    "demo_url": "https://livreoaty.vercel.app",
+    "github_url": "https://github.com/Ammi-dev-sudo/LivreoAty",
     "project_url": null,
-    "year": 2025,
+    "year": 2026,
     "start_date": null,
     "end_date": null,
-    "is_featured": false,
-    "tags": "python,pyqt6,sqlite,mvc,energy-monitoring,desktop-app",
-    "created_at": "2026-10-25 17:23:28.798819",
-    "updated_at": "2026-10-25 17:24:50.524275",
+    "is_featured": true,
+    "tags": "angular, typescript, spring boot, java, leaflet, livraison, logistique, suivi gps, dashboard, web",
+    "created_at": "2026-12-06 17:18:00",
+    "updated_at": "2026-12-06 17:18:00",
     "images": [
       {
-        "id": 24,
-        "image": "/projects/energie-de-batiment/gallery-1.png",
-        "caption": "Page/onglet de gestion des équipements",
+        "id": 1203,
+        "image": "/projects/livreoaty/gallery-1.webp",
+        "caption": "Tableau de bord — vue d'ensemble des commandes et performance opérationnelle",
         "order": 0
       },
       {
-        "id": 25,
-        "image": "/projects/energie-de-batiment/gallery-2.png",
-        "caption": "Vue montrant la consommation en cours (par jour,ou mensuel etc,...)",
-        "order": 0
+        "id": 1201,
+        "image": "/projects/livreoaty/gallery-2.webp",
+        "caption": "Page d'accueil — présentation du service de livraison",
+        "order": 1
       },
       {
-        "id": 26,
-        "image": "/projects/energie-de-batiment/gallery-3.png",
-        "caption": "Gestion des coupures électrique",
-        "order": 0
+        "id": 1202,
+        "image": "/projects/livreoaty/gallery-3.webp",
+        "caption": "Connexion — comptes de démonstration par rôle",
+        "order": 2
       },
       {
-        "id": 27,
-        "image": "/projects/energie-de-batiment/gallery-4.png",
-        "caption": "Onglet ou fenêtre des anomalies/détections",
-        "order": 0
+        "id": 1204,
+        "image": "/projects/livreoaty/gallery-4.webp",
+        "caption": "Tableau de bord — missions et itinéraires en direct sur la carte",
+        "order": 3
+      },
+      {
+        "id": 1207,
+        "image": "/projects/livreoaty/gallery-5.webp",
+        "caption": "Commandes — registre opérationnel et actions",
+        "order": 4
+      },
+      {
+        "id": 1210,
+        "image": "/projects/livreoaty/gallery-6.webp",
+        "caption": "Suivi en direct — itinéraires et missions sur carte",
+        "order": 5
+      },
+      {
+        "id": 1208,
+        "image": "/projects/livreoaty/gallery-7.webp",
+        "caption": "Livreurs — disponibilité, zones et capacités de la flotte",
+        "order": 6
+      },
+      {
+        "id": 1209,
+        "image": "/projects/livreoaty/gallery-8.webp",
+        "caption": "Incidents — signalements, priorités et résolution",
+        "order": 7
+      },
+      {
+        "id": 1205,
+        "image": "/projects/livreoaty/gallery-9.webp",
+        "caption": "Analyses — chiffre d'affaires, volumes et taux de réussite",
+        "order": 8
+      },
+      {
+        "id": 1206,
+        "image": "/projects/livreoaty/gallery-10.webp",
+        "caption": "Analyses — revenus par livreur et derniers incidents",
+        "order": 9
+      },
+      {
+        "id": 1211,
+        "image": "/projects/livreoaty/gallery-11.webp",
+        "caption": "Catalogue — produits et ajout au panier",
+        "order": 10
+      },
+      {
+        "id": 1212,
+        "image": "/projects/livreoaty/gallery-12.webp",
+        "caption": "Panier — préparation de commande et estimation",
+        "order": 11
+      },
+      {
+        "id": 1213,
+        "image": "/projects/livreoaty/gallery-13.webp",
+        "caption": "Clients — synthèse des clients et commerces",
+        "order": 12
+      },
+      {
+        "id": 1214,
+        "image": "/projects/livreoaty/gallery-14.webp",
+        "caption": "Tarification — socle de calcul et règles opérationnelles",
+        "order": 13
       }
     ]
   },
@@ -796,48 +665,6 @@ const projects = [
     ]
   },
   {
-    "id": 5,
-    "title": "Biblio",
-    "project_type": "desktop",
-    "slug": "biblio",
-    "short_description": "Application desktop de gestion de bibliothèque en Python/Tkinter : catégories , livres , membres et emprunts avec règles métier , base SQLite",
-    "description": "Bibliothèque est une application de bureau (desktop) développée en Python avec Tkinter (bibliothèque graphique standard de Python), conçue pour gérer le fonds et les prêts d'une bibliothèque.\r\n\r\nL'interface propose une navigation par menu latéral avec quatre pages :\r\n\r\n• CATÉGORIES — ajout et suppression de catégories de livres.\r\n• LIVRES — ajout d'un livre (titre + catégorie), suppression et liste avec indicateur de disponibilité (Oui/Non).\r\n• MEMBRES — gestion des adhérents (nom, contact) et consultation de l'historique des emprunts de chaque membre.\r\n• EMPRUNTS — enregistrement d'un emprunt (livre, membre, date de retour prévue) et retour d'un livre avec horodatage automatique ; liste des prêts avec statut \"NON RENDU\".\r\n\r\nDes règles métier sont appliquées : un livre déjà emprunté ne peut pas être prêté à nouveau, et un membre ayant un livre non rendu ne peut pas emprunter un autre livre.\r\n\r\nL'application suit une architecture MVC (Models / Views / Controllers), utilise SQLite comme base de données avec des clés étrangères en cascade, et fonctionne entièrement hors ligne.",
-    "thumbnail": "/projects/biblio/thumbnail.png",
-    "technologies": [],
-    "role": "Développeur",
-    "client": null,
-    "demo_url": null,
-    "github_url": "https://github.com/Ammi-dev-sudo/Biblio",
-    "project_url": null,
-    "year": 2025,
-    "start_date": null,
-    "end_date": null,
-    "is_featured": false,
-    "tags": "python, tkinter, sqlite, mvc, desktop, bibliothèque, prêt de livres",
-    "created_at": "2026-10-20 20:11:48.809248",
-    "updated_at": "2026-10-25 17:26:04.894322",
-    "images": [
-      {
-        "id": 14,
-        "image": "/projects/biblio/gallery-1.png",
-        "caption": "Liste des livres",
-        "order": 0
-      },
-      {
-        "id": 15,
-        "image": "/projects/biblio/gallery-2.png",
-        "caption": "Liste des membres",
-        "order": 0
-      },
-      {
-        "id": 16,
-        "image": "/projects/biblio/gallery-3.png",
-        "caption": "Historique des emprunts",
-        "order": 0
-      }
-    ]
-  },
-  {
     "id": 2,
     "title": "Tantsaha connecte",
     "project_type": "mobile",
@@ -887,6 +714,179 @@ const projects = [
         "id": 5,
         "image": "/projects/tantsaha-connecte/gallery-5.png",
         "caption": "Le page des parcelle",
+        "order": 0
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Énergie de bâtiment",
+    "project_type": "desktop",
+    "slug": "energie-de-batiment",
+    "short_description": "Application desktop en Python et PyQt6 permettant de suivre , gérer et analyser la consomamtion électrique d'un foyer avec détection d'anomalies.",
+    "description": "Énergie de bâtiment  est une application de bureau développée en Python avec PyQt6 et SQLite. Elle permet de gérer les équipements électriques, les sources d'énergie et leurs tarifs, de suivre la consommation en temps réel, d'enregistrer l'historique, de gérer les coupures électriques et de détecter automatiquement d'éventuelles anomalies de consommation. Le projet est structuré selon une architecture MVC (Modèle-Vue-Contrôleur) pour un code clair et maintenable.",
+    "thumbnail": "/projects/energie-de-batiment/thumbnail.png",
+    "technologies": [
+      {
+        "id": 11,
+        "name": "MVC",
+        "order": 0
+      },
+      {
+        "id": 19,
+        "name": "POO",
+        "order": 0
+      },
+      {
+        "id": 9,
+        "name": "PyQt6",
+        "order": 0
+      },
+      {
+        "id": 8,
+        "name": "Python",
+        "order": 0
+      },
+      {
+        "id": 10,
+        "name": "SQLite",
+        "order": 0
+      }
+    ],
+    "role": "Développeur Full-Stack",
+    "client": "Projet scolaire",
+    "demo_url": null,
+    "github_url": "https://github.com/Ammi-dev-sudo/jiroandrano",
+    "project_url": null,
+    "year": 2025,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": false,
+    "tags": "python,pyqt6,sqlite,mvc,energy-monitoring,desktop-app",
+    "created_at": "2026-10-25 17:23:28.798819",
+    "updated_at": "2026-10-25 17:24:50.524275",
+    "images": [
+      {
+        "id": 24,
+        "image": "/projects/energie-de-batiment/gallery-1.png",
+        "caption": "Page/onglet de gestion des équipements",
+        "order": 0
+      },
+      {
+        "id": 25,
+        "image": "/projects/energie-de-batiment/gallery-2.png",
+        "caption": "Vue montrant la consommation en cours (par jour,ou mensuel etc,...)",
+        "order": 0
+      },
+      {
+        "id": 26,
+        "image": "/projects/energie-de-batiment/gallery-3.png",
+        "caption": "Gestion des coupures électrique",
+        "order": 0
+      },
+      {
+        "id": 27,
+        "image": "/projects/energie-de-batiment/gallery-4.png",
+        "caption": "Onglet ou fenêtre des anomalies/détections",
+        "order": 0
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Biblio",
+    "project_type": "desktop",
+    "slug": "biblio",
+    "short_description": "Application desktop de gestion de bibliothèque en Python/Tkinter : catégories , livres , membres et emprunts avec règles métier , base SQLite",
+    "description": "Bibliothèque est une application de bureau (desktop) développée en Python avec Tkinter (bibliothèque graphique standard de Python), conçue pour gérer le fonds et les prêts d'une bibliothèque.\r\n\r\nL'interface propose une navigation par menu latéral avec quatre pages :\r\n\r\n• CATÉGORIES — ajout et suppression de catégories de livres.\r\n• LIVRES — ajout d'un livre (titre + catégorie), suppression et liste avec indicateur de disponibilité (Oui/Non).\r\n• MEMBRES — gestion des adhérents (nom, contact) et consultation de l'historique des emprunts de chaque membre.\r\n• EMPRUNTS — enregistrement d'un emprunt (livre, membre, date de retour prévue) et retour d'un livre avec horodatage automatique ; liste des prêts avec statut \"NON RENDU\".\r\n\r\nDes règles métier sont appliquées : un livre déjà emprunté ne peut pas être prêté à nouveau, et un membre ayant un livre non rendu ne peut pas emprunter un autre livre.\r\n\r\nL'application suit une architecture MVC (Models / Views / Controllers), utilise SQLite comme base de données avec des clés étrangères en cascade, et fonctionne entièrement hors ligne.",
+    "thumbnail": "/projects/biblio/thumbnail.png",
+    "technologies": [],
+    "role": "Développeur",
+    "client": null,
+    "demo_url": null,
+    "github_url": "https://github.com/Ammi-dev-sudo/Biblio",
+    "project_url": null,
+    "year": 2025,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": false,
+    "tags": "python, tkinter, sqlite, mvc, desktop, bibliothèque, prêt de livres",
+    "created_at": "2026-10-20 20:11:48.809248",
+    "updated_at": "2026-10-25 17:26:04.894322",
+    "images": [
+      {
+        "id": 14,
+        "image": "/projects/biblio/gallery-1.png",
+        "caption": "Liste des livres",
+        "order": 0
+      },
+      {
+        "id": 15,
+        "image": "/projects/biblio/gallery-2.png",
+        "caption": "Liste des membres",
+        "order": 0
+      },
+      {
+        "id": 16,
+        "image": "/projects/biblio/gallery-3.png",
+        "caption": "Historique des emprunts",
+        "order": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Vente Fictive",
+    "project_type": "desktop",
+    "slug": "vente-fictive",
+    "short_description": "Application desktop de gestion commerciale en Python/PyQt6 : stock, clients et ventes gérés via une interface à onglets avec base SQLite.",
+    "description": "Vente Fictive est une application de bureau (desktop) développée en Python avec le framework graphique PyQt6.\r\n\r\nElle permet de gérer une activité commerciale complète à travers une interface moderne à trois onglets :\r\n\r\n• STOCK — ajout, modification et suppression des produits avec catégories (Électronique, Vêtements, Alimentaire) et suivi des quantités.\r\n• CLIENTS — CRUD complet des clients (nom, prénom, email, téléphone, adresse) avec contrôle des doublons par email.\r\n• VENTES — enregistrement des ventes : sélection du client et du produit, quantité, mise à jour automatique du stock et traçabilité des transactions.\r\n\r\nL'application suit une architecture MVC stricte (Models / Views / Controllers) et utilise SQLite comme base de données. L'interface applique un thème clair épuré avec des tableaux sans bordures visibles et une navigation par onglets.",
+    "thumbnail": "/projects/vente-fictive/thumbnail.png",
+    "technologies": [
+      {
+        "id": 11,
+        "name": "MVC",
+        "order": 0
+      },
+      {
+        "id": 9,
+        "name": "PyQt6",
+        "order": 0
+      },
+      {
+        "id": 8,
+        "name": "Python",
+        "order": 0
+      },
+      {
+        "id": 10,
+        "name": "SQLite",
+        "order": 0
+      }
+    ],
+    "role": "Développeur",
+    "client": "Projet scolaire",
+    "demo_url": null,
+    "github_url": "https://github.com/Ammi-dev-sudo/Vente_fictive",
+    "project_url": null,
+    "year": 2025,
+    "start_date": null,
+    "end_date": null,
+    "is_featured": true,
+    "tags": "python, pyqt6, sqlite, mvc, desktop, gestion de stock, gestion commerciale",
+    "created_at": "2026-10-20 17:23:21.586329",
+    "updated_at": "2026-10-25 17:26:24.475159",
+    "images": [
+      {
+        "id": 6,
+        "image": "/projects/vente-fictive/gallery-1.png",
+        "caption": "Page client(Ajout et Liste des clients avec modification",
+        "order": 0
+      },
+      {
+        "id": 7,
+        "image": "/projects/vente-fictive/gallery-2.png",
+        "caption": "La page de vente",
         "order": 0
       }
     ]
